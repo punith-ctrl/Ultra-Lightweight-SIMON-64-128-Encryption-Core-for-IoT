@@ -1,0 +1,2 @@
+# Ultra-Lightweight-SIMON-64-128-Encryption-Core-for-IoT
+We are designing a small digital hardware circuit in Verilog for the SIMON 64/128 cipher.It takes a 64-bit message block and a 128-bit secret key,scrambles the data across 44 rounds using only simple logic operations(bit rotations,AND,and XOR) and outputs a 64-bit scrambled result.To save chip space,one round circuit is reused over 44 clock cycles
